@@ -1,0 +1,6 @@
+id: default
+allowed-rarities: ALL
+item:
+  # This needs to be FISHING_ROD
+  material: FISHING_ROD
+  displayname: '&eEvenMoreFish Fishing Rod'

@@ -1,0 +1,61 @@
+weight: 1000
+worth-multiplier: 0.1
+broadcast: false
+# Change the sizing ranges of the fish.
+size:
+  # Absolute minimum size the fish can be, this must be an integer
+  minSize: 1
+  # Absolute maximum size the fish can be, this must be an integer
+  maxSize: 105
+id: Common
+fish:
+  Cod: {}
+  Atlantic Cod:
+    # You can set custom requirements that the fish needs to appear, there's a whole wiki page for this: https://github.com/Oheers/EvenMoreFish/wiki/Requirements
+    requirements:
+      biome:
+      - COLD_OCEAN
+      - DEEP_COLD_OCEAN
+      - DEEP_LUKEWARM_OCEAN
+      - DEEP_OCEAN
+      - LUKEWARM_OCEAN
+      - OCEAN
+      - WARM_OCEAN
+  Rockfish: {}
+  Tuna: {}
+  Mackerel: {}
+  Spanish Mackerel:
+    item:
+      lore:
+      - '&7Hola!'
+  Salmon:
+    item:
+      # This takes in a material value. This can be found by pressing F3 + H in-game and hovering over the item or searching (CTRL + F) the javadocs: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+      material: SALMON
+  Pufferfish:
+    item:
+      material: PUFFERFISH
+    # Lets you apply effects to the user that catches the fish. In the format POTION:STRENGTH:DURATION, find a list of potion names here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+    effect: POISON:1:2
+  Tropical Fish:
+    item:
+      material: TROPICAL_FISH
+  Red Mullet: ''
+  Anchovy: ''
+  Haddock: ''
+  Bluefish: ''
+  Carp: ''
+  Silver Carp: ''
+  Grass Carp: ''
+  Koi Carp: ''
+  Black Carp: ''
+  Lemon Shark: ''
+  Sea Snail:
+    item:
+      material: NAUTILUS_SHELL
+  Eel: ''
+  Tadpole: ''
+  Seagull Feather:
+    item:
+      material: FEATHER
+format: '&7{name}'

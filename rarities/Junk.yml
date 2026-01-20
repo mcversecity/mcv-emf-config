@@ -1,0 +1,35 @@
+weight: 50
+worth-multiplier: 0.1
+broadcast: false
+size:
+  minSize: 15
+  maxSize: 155
+id: Junk
+fish:
+  Rusty Bucket:
+    item:
+      # This gives the user just the item, they will be registered into competitions as having caught the item and will receive a "You have caught a Junk Rusty Bucket" but will be given just a normal bucket with no lore etc.
+      raw-material: BUCKET
+  Rusty Spoon:
+    item:
+      material: IRON_SHOVEL
+  Fishing Rod:
+    item:
+      material: FISHING_ROD
+  # Don't worry that it isn't coloured nicely like the rest of the fish names, or that your YAML editor may be throwing errors at you, the plugin will accept this. Or at least it did the last time I tested this config file.
+  Explorer's Boat:
+    item:
+      # The plugin will pick a random one of these items to choose from and give them to the player.
+      materials:
+      - OAK_BOAT
+      - SPRUCE_BOAT
+      - BIRCH_BOAT
+      - ACACIA_BOAT
+      - JUNGLE_BOAT
+      - DARK_OAK_BOAT
+      - MANGROVE_BOAT
+  Old Fisher's Hat:
+    item:
+      material: LEATHER_HELMET
+      dye-colour: '#888877'
+format: '&#888888{name}'

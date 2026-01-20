@@ -1,0 +1,141 @@
+weight: 1
+worth-multiplier: 0.17
+broadcast: true
+size:
+  minSize: 800
+  maxSize: 7999
+id: Mythical
+format: '&5{name}'
+fish:
+  Cosmic Rave Whale:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE2OGY1OWExODdmNWI3MTgzZGYyZWE3MDhhNmU0NzA0ODQ1YWZkNDMzMjcyY2QzMmNiZWQ1MjI4NmRiMWZkMyJ9fX0=
+      glowing: true
+      lore:
+      - '&fA plushie of'
+      - '&5Cosmic Rave Whale'
+      - '&fDJ of the &1Deep Depths'
+    requirements:
+      nearby-players: 3 # When there are 5 players within range of the player.
+  Orca:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGUzMDM4ZjNmNTMxOWEyYjU3NzM3ZWY3ZGMzYWE2NzhiMzRkOWY1NTAxNjRjYzM3ZGEyMjMxZWY0ZjgyZjU2OSJ9fX0=
+      glowing: true
+      lore:
+      - 'Curious apex predator'
+    requirements:
+      nearby-players: 3
+  Scary Hippo:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJiZGIwNjk4ZmQ1OTQ4ZjJlNDNiMGRjMWI2NGYzMWFhYWY5NGYxMzI3YzZlMjViYjAxOTFkYjBmZTg1YThhOCJ9fX0=
+      glowing: true
+      lore:
+      - 'Scary or just plain cute?'
+    requirements:
+      nearby-players: 3
+  Octodad:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWRmZmFlY2QzNjY1NjM0ZDM3MmRjMGNmNWY3NTY3ODNjMTgzZTE5YTYyZWJiMTlmZmFhMDhhZmVjYzEyZTM2MCJ9fX0=
+      glowing: true
+      lore:
+      - 'A clumsy octopus trying its best.'
+    requirements:
+      nearby-players: 3
+  Elder Guardian:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzBmODY4Y2FmMTljZjIxMjRmMGZlZjk4ZTZiODc3M2QyN2ZiZjQyZDkzYWFiMDZiMjJlZTAzM2IyYWVlNjQ0NyJ9fX0=
+      glowing: true
+      lore:
+      - 'An ancient guardian lurking in the deep.'
+    requirements:
+      nearby-players: 3
+  Jaws:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZlN2FhMTcyMDUyNGFjZGFiNzRiNGZjOGU5YmMwNjZjN2ZlOGYzYzkwMmFjNThhNjkyZGUxMmUxZWIxODQzIn19fQ==
+      glowing: true
+      lore:
+      - '… dun dun… dun dun…'
+    requirements:
+      nearby-players: 3
+  FlapJack Octopus:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQ3YmFkODIyNDlhNWEyNWZlZjhiNTM3MWRhMWMwNDBlNDhmNzZjNTVmZGQ4ZGExOGIyZjRiOTliNzU1NzFjNCJ9fX0=
+      glowing: true
+      lore:
+      - 'It flaps around like a pancake. '
+    requirements:
+      nearby-players: 3
+  Leviathan:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc2ZDUyMDViZWNjN2YxN2U4OTkzYjUyMmNhMjEwZTFlMTMyODhhY2UwYzQyMDk4ODllODJjOGQ3NTFmMTA1NyJ9fX0=
+      glowing: true
+      lore:
+      - 'A colossal sea beast that stirs the deep.'
+    requirements:
+      nearby-players: 3
+  Skele-Fish:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzZTBhMjUwNDhiNjBhMmNjMDkyZjcyOTQzMTU5ZWMxNzAwNjNiYjIzNWFhNzk2OTBlZjM0YWIxODFkNjkxIn19fQ==
+      glowing: true
+      lore:
+      - 'This fish is quite the… bone rattler.'
+    requirements:
+      nearby-players: 3
+  Dragon:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWE4MzFiMTcwMjIyYTJhNjgzNWU4NDVhZjRjOWNmZjIzYmEzZDM4NmNjZTlhNmQyMWY2NTZkMDE4MTg0NDUxNSJ9fX0=
+      glowing: true
+      lore:
+      - 'powerful and destructive'
+    requirements:
+      nearby-players: 3
+  Creaking Cow:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDI4NmQxMmQ1MzI3MGE1YTdiMzYwOTMzMmIzZWE4ZDJhNTliMWM5ZjRiMDZmN2M0OTg5NTI4ODdkODc3MGFlMyJ9fX0=
+      glowing: true
+      lore:
+      - 'noisy and clumsy'
+    requirements:
+      nearby-players: 3
+  Squirrel:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWVmNmVkNzY2MzY4YTllMDdiM2IzMTZhODllZmNiOTM3MThjODY2ZmE5MmI5YWFhYTRlYjY4ZGZlNDc2YjFkNSJ9fX0=
+      glowing: true
+      lore:
+      - 'agile and busy'
+    requirements:
+      nearby-players: 3
+    size:
+      minSize: 999
+      maxSize: 5000
+    set-worth: 5000
+  Shulker Turtle:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmQyOTFiNWI0YWVmYWQ4OTQwZjZiMDBkZmZjMzZmYTlmYjJlMWViNDI2Yjg2ZGU3ODgyODNkZDExM2QzNGE3ZCJ9fX0=
+      glowing: true
+    requirements:
+      nearby-players: 3
+  Crocodile:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTk1MmVlZjMxYTA4MjFlMjlmODJlZGI4MjM1Y2VjMDEwMmJmNGY0YmU5YzJhNWE0MGNjZWU0ZTUyMThhMDFmYiJ9fX0=
+      glowing: true
+    requirements:
+      nearby-players: 3
+  Shark:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTMyMzYyZjNiNjQwMzNlNWE0NTJhZWJkZWQwYjI2M2IwODI1NDkwYWZhZjhiNjY4ZGI2OTU5MWM1ODZiNGJjOSJ9fX0=
+      glowing: true
+    requirements:
+      nearby-players: 3
+  Larry Ender:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODMzMTkwMTUxOWViNDc3YjQyMjg1YjdmOGM4ZjJiNzcxMDU5NjRmNWI0MTU2MmMyMWViZWZhZjE2Nzg2NzkxOSJ9fX0=
+      glowing: true
+    requirements:
+      nearby-players: 3
+  Luna Ender:
+    item:
+      head-64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRjN2EyN2MyODMxM2FkNmMxOWExM2Y3Y2UzODA3NTBmZGQyZmExNmI4ZWNiMzhlNDNlNzEzNmRlMmMxMmIzNCJ9fX0=
+      glowing: true
+    requirements:
+      nearby-players: 3

@@ -1,0 +1,14 @@
+type: MOST_FISH
+duration: 10
+days:
+  Sunday:
+  - 20:00
+alerts:
+- 5:00
+- 2:00
+bossbar-colour: BLUE
+bossbar-prefix: '&b&lFishing Contest: '
+id: sundayCompetition2
+rewards:
+  '1':
+  - COMMAND:lp user {player} parent add tags-fishing

@@ -1,0 +1,11 @@
+item:
+  material: SOUL_TORCH
+  displayname: '&5Mythical Lure'
+  glowing: true
+rarities:
+- Mythical
+catch-weight: 1
+application-weight: 40
+max-baits: 20
+id: Mythical Lure
+disabled: false

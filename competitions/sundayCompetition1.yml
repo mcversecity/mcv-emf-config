@@ -1,0 +1,9 @@
+type: LARGEST_FISH
+duration: 10
+days:
+  Sunday:
+  - 13:00
+id: sundayCompetition1
+rewards:
+  '1':
+  - COMMAND:lp user {player} parent add tags-fishing

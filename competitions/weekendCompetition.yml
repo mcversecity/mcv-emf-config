@@ -1,0 +1,28 @@
+type: SPECIFIC_FISH
+duration: 15
+allowed-rarities:
+- Uncommon
+- Epic
+- Legendary
+# ALlows for specific times to be set, if your competition isn't running, make sure it isn't set to start during another competition.
+# The timezone for these is whichever timezone your server is set to.
+days:
+  Saturday:
+  - 03:00
+  - 15:00
+  Sunday:
+  - 03:00
+  - 15:00
+# You might want to set custom rewards for each competition, especially if you've got number-needed set to greater than 1
+rewards:
+  '1':
+  - COMMAND:lp user {player} parent add tags-fishing
+  - MONEY:250
+  - MESSAGE:&eCongratulations!
+  '2':
+  - MONEY:100
+number-needed: 1
+bossbar-colour: YELLOW
+bossbar-prefix: '&6&lFishing Contest: '
+minimum-players: 5
+id: weekendCompetition

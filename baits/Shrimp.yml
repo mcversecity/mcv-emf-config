@@ -1,0 +1,24 @@
+item:
+  material: NAUTILUS_SHELL
+  # How should this be displayed in game?
+  displayname: '&#ff7777Shrimps'
+  glowing: true
+  lore:
+  - <gray>Boosts Carp, Bluefish, Haddock
+  - <gray>Boosts Sunfish, Goldfish, Nemo
+# This lists the fish that are attracted to this bait (make sure to specify the rarity and ensure there's no typos)
+fish:
+  Common:
+  - Carp
+  - Bluefish
+  - Haddock
+  Rare:
+  - Sunfish
+  - Goldfish
+  - Nemo
+catch-weight: 100
+application-weight: 150
+max-baits: 100
+id: Shrimp
+disabled: false
+format: '&#ff7777{name}'

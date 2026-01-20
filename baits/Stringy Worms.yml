@@ -1,0 +1,13 @@
+item:
+  material: STRING
+  glowing: true
+  lore:
+  - <gray>Boosts Common and Legendary
+rarities:
+- Common
+- Legendary
+catch-weight: 20
+application-weight: 40
+max-baits: 16
+id: Stringy Worms
+disabled: false
